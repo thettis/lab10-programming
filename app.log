@@ -1,0 +1,10 @@
+2026-10-15 14:23:01 [ERROR] 192.168.1.5 - Database connection failed
+2026-10-15 14:24:15 [INFO] 10.0.0.12 - User login successful
+2026-10-15 14:25:30 [ERROR] 192.168.1.5 - Timeout
+2026-10-15 14:26:10 [WARNING] 192.168.1.20 - Disk usage 85%
+2026-10-15 14:27:02 [ERROR] 10.0.0.12 - File not found
+2026-10-15 14:28:45 [INFO] 192.168.1.5 - Request processed
+строка без формата
+2026-10-15 14:29:10 [ERROR] 192.168.1.5 - Permission denied
+2026-10-15 14:30:00 [WARNING] 10.0.0.12 - Slow response
+2026-10-15 14:31:20 [INFO] 192.168.1.20 - Health check ok
