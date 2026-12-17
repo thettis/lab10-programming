@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.exe
+*.out
+/report.txt
+samost/notes.txt
+samost/numbers.txt
+samost/result.txt
+samost/errors.txt
+samost/report.txt
+samost/tasks.txt
